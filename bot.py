@@ -25,7 +25,7 @@ if not TOKEN:
 
 bot = Bot(TOKEN)
 dp = Dispatcher()
-@bot.message_handler(commands=['start'])
+@dp.massage(Command "start") 
 def send_welcome(message):
     bot.reply_to(message, "Merhaba! Sana nasıl yardımcı olabilirim?")
 db = sqlite3.connect(DB)
