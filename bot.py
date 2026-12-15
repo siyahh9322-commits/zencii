@@ -25,7 +25,9 @@ if not TOKEN:
 
 bot = Bot(TOKEN)
 dp = Dispatcher()
-
+@bot.message_handler(commands=['start'])
+def send_welcome(message):
+    bot.reply_to(message, "Merhaba! Sana nasıl yardımcı olabilirim?")
 db = sqlite3.connect(DB)
 db.row_factory = sqlite3.Row
 db.execute("""CREATE TABLE IF NOT EXISTS ad_requests (

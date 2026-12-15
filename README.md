@@ -50,3 +50,4 @@ Bot dekont mesajını tek başına gerçek ödeme kanıtı saymaz. Banka/kripto/
 - Sohbeti canlı tutan otomatik sorular/anketler bu ilk sürümde henüz eklenmedi.
 - Botun çalışması için sürekli açık bir sunucu/VPS gerekir.
 - Tokenı kimseyle paylaşma; `.env` dosyasını herkese açık yere yükleme.
+"# zencii" 
